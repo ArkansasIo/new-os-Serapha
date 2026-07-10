@@ -1,0 +1,5 @@
+controller settings
+on S command save_settings
+on D goto devices
+on U goto user
+on B goto main

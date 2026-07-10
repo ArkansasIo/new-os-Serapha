@@ -1,0 +1,6 @@
+controller files
+on O command open_file
+on C command copy_file
+on D command delete_file
+on R command rename_file
+on B goto main

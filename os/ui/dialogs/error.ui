@@ -1,0 +1,4 @@
+dialog error
+title Error
+text An operation failed.
+button OK

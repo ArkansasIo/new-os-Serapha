@@ -1,0 +1,34 @@
+{
+  "name": "my-project-owned-system",
+  "tracks": 77,
+  "sectors_per_track": 26,
+  "sector_size": 128,
+  "reserved_tracks": 2,
+  "fill": "0xE5",
+  "boot_tracks": [
+    {
+      "name": "my-monitor",
+      "path": "my-binaries/firmware/monitor.bin",
+      "offset": 0
+    },
+    {
+      "name": "my-bios",
+      "path": "my-binaries/cpm/bios.bin",
+      "offset": 1024
+    }
+  ],
+  "optional_legal_components": [
+    {
+      "name": "ccp",
+      "path": "vendor/cpm/ccp.bin",
+      "offset": 4096,
+      "required": false
+    },
+    {
+      "name": "bdos",
+      "path": "vendor/cpm/bdos.bin",
+      "offset": 8192,
+      "required": false
+    }
+  ]
+}

@@ -9,3 +9,5 @@ build/
 *.obj
 *.prn
 *.map
+vendor/
+output/

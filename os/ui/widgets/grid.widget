@@ -1,0 +1,3 @@
+widget grid
+states normal focus
+render columns rows cursor

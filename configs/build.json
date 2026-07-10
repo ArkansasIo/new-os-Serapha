@@ -1,0 +1,7 @@
+{
+  "assembler": "tools/asm8080.js",
+  "binary_builder": "tools/build-my-binaries.ps1",
+  "system_image_builder": "tools/build-system-image.ps1",
+  "ui_preview_builder": "tools/build-ui-preview.ps1",
+  "exe_builder": "tools/build-exe-from-asm.ps1"
+}

@@ -1,0 +1,5 @@
+style mono
+border ascii
+focus inverse
+error reverse
+warning underline

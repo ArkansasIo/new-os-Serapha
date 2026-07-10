@@ -1,0 +1,6 @@
+menu database
+item T Tables tables
+item Q Query query
+item I Import import
+item E Export export
+item B Back main

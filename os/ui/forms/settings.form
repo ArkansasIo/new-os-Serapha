@@ -1,0 +1,6 @@
+form settings
+field console_speed integer
+field default_drive char 1
+field default_user integer
+field shell char 8
+field menu bool

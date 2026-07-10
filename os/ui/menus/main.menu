@@ -1,0 +1,7 @@
+menu main
+item F Files files
+item D Database database
+item S Spreadsheet spreadsheet
+item T Settings settings
+item H Help help
+item Q Quit quit

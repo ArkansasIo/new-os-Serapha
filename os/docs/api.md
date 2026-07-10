@@ -14,3 +14,7 @@
 | GETCFG | `09h` | Read runtime config placeholder. |
 | SETCFG | `0Ah` | Write runtime config placeholder. |
 | EVENT | `0Bh` | Poll event queue. |
+
+High-level service function constants are defined in
+`os/api/service-functions.inc`, and their dispatcher is implemented in
+`os/api/service-dispatch.asm`.

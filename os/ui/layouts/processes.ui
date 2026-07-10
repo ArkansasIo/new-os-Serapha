@@ -1,0 +1,5 @@
+screen processes
+title Processes
+menu Refresh Kill Back
+grid tasks id state name entry stack
+status Cooperative task records

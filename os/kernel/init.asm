@@ -9,4 +9,5 @@ CPMX_INIT:
             CALL CPMX_EVENT_INIT
             CALL CPMX_SCHED_INIT
             CALL CPMX_TTY_INIT
+            CALL SERVICES_INIT
             RET

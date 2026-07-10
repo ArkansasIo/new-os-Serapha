@@ -1,0 +1,36 @@
+{
+  "name": "project-owned-cpmx-binaries",
+  "description": "Generated binary outputs built from the current repository source files.",
+  "targets": [
+    {
+      "name": "monitor-rom",
+      "source": "firmware/monitor.asm",
+      "output": "my-binaries/firmware/monitor.bin",
+      "format": "raw 8080 ROM image"
+    },
+    {
+      "name": "bios-image",
+      "source": "cpm/bios.asm",
+      "output": "my-binaries/cpm/bios.bin",
+      "format": "raw relocated BIOS image"
+    },
+    {
+      "name": "hello-com",
+      "source": "examples/hello.asm",
+      "output": "my-binaries/programs/hello.com",
+      "format": "CP/M COM program"
+    },
+    {
+      "name": "echo-com",
+      "source": "examples/echo.asm",
+      "output": "my-binaries/programs/echo.com",
+      "format": "CP/M COM program"
+    },
+    {
+      "name": "system-disk",
+      "source": "cpm/my-system-layout.json",
+      "output": "my-binaries/images/cpmx-system.dsk",
+      "format": "CP/M-style disk image"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "screens": [
+    "main",
+    "files",
+    "database",
+    "spreadsheet",
+    "settings",
+    "help",
+    "processes"
+  ],
+  "dialogs": [
+    "file-open",
+    "confirm",
+    "error",
+    "about"
+  ],
+  "forms": [
+    "device",
+    "user",
+    "settings",
+    "database-query"
+  ]
+}

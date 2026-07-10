@@ -1,0 +1,6 @@
+menu spreadsheet
+item N New new_sheet
+item E Edit edit_cell
+item F Formula formula
+item S Save save_sheet
+item B Back main

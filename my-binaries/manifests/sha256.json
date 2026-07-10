@@ -1,0 +1,37 @@
+[
+    {
+        "path":  ".\\my-binaries\\cpm\\bios.bin",
+        "bytes":  459,
+        "sha256":  "86cfd13fd3f0cf925e7ee2e5f8cf8041db1a799f2d096ecd20d3274e9d8b2d61"
+    },
+    {
+        "path":  ".\\my-binaries\\firmware\\monitor.bin",
+        "bytes":  133,
+        "sha256":  "1baa77ae0c16d294d1020c6776a00eef36e2153d628a6de81626585726ce0589"
+    },
+    {
+        "path":  ".\\my-binaries\\images\\cpmx-system.dsk",
+        "bytes":  256256,
+        "sha256":  "e5a7dccd0cc8e4f0b0ad3e94b13a35d20bd88bfb965f4e6fcb078bfc1318ab57"
+    },
+    {
+        "path":  ".\\my-binaries\\programs\\echo.com",
+        "bytes":  16,
+        "sha256":  "cf530b82d1f12bd85e1fb08582dafbbafc9118583382cd0222f6890780386187"
+    },
+    {
+        "path":  ".\\my-binaries\\programs\\hello.com",
+        "bytes":  29,
+        "sha256":  "4b13c0c7d5161311a520556d4d8b2de01ca1437d80b5f8be450fd93c5b79a82f"
+    },
+    {
+        "path":  ".\\my-binaries\\README.md",
+        "bytes":  573,
+        "sha256":  "479b4011209901fae0ea9a47f33f76dd8cb25faa2b60c24ccb9b1f877e93816c"
+    },
+    {
+        "path":  ".\\my-binaries\\source-map.json",
+        "bytes":  991,
+        "sha256":  "eaf8419578260891befbbf75ae0115eb5bf9b9a85f953ea58f308860104d3b78"
+    }
+]

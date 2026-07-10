@@ -1,0 +1,72 @@
+# CPMX Functions And Subfunctions
+
+## Admin
+
+- `ADMIN_INIT`
+- `ADMIN_SHOW_SYSTEM`
+- `ADMIN_RELOAD_CONFIG`
+
+## Clock
+
+- `CLOCK_INIT`
+- `CLOCK_TICK`
+- `CLOCK_GET`
+- `CLOCK_SET`
+
+## Diagnostics
+
+- `DIAG_INIT`
+- `DIAG_RUN_ALL`
+- `DIAG_MEMORY`
+- `DIAG_DEVICES`
+- `DIAG_DISK`
+
+## Files
+
+- `FILES_INIT`
+- `FILES_LIST`
+- `FILES_COPY`
+- `FILES_DELETE`
+- `FILES_RENAME`
+
+## Logging
+
+- `LOG_INIT`
+- `LOG_WRITE`
+- `LOG_ERROR`
+
+## Packages
+
+- `PKG_INIT`
+- `PKG_LIST`
+- `PKG_FIND`
+- `PKG_LAUNCH`
+
+## Settings
+
+- `SETTINGS_INIT`
+- `SETTINGS_SHOW`
+- `SETTINGS_SAVE`
+- `SETTINGS_LOAD_DEFAULTS`
+
+## Users
+
+- `USERS_INIT`
+- `USERS_CURRENT`
+- `USERS_SET`
+- `USERS_REQUIRE_ADMIN`
+
+## GUI
+
+- `GUI_INIT`
+- `GUI_CLEAR`
+- `GUI_DRAW_SCREEN`
+- `GUI_DRAW_MENU`
+- `GUI_DRAW_STATUS`
+- `GUI_OPEN_DIALOG`
+- `GUI_CLOSE_DIALOG`
+- `GUI_READ_EVENT`
+- `GUI_SET_FOCUS`
+- `GUI_GET_FOCUS`
+- `GUI_SET_THEME`
+- `GUI_INVALIDATE`

@@ -12,11 +12,18 @@ and spreadsheet-style records.
 - `api/` - jump tables and service numbers.
 - `shell/` - text UI menus and command shell modules.
 - `apps/` - bundled applications.
+- `services/` - feature-level services such as files, users, logging, settings, diagnostics, and packages.
 - `database/` - table schemas, record layouts, and SQL-like command routines.
 - `spreadsheet/` - workbook, sheet, cell, and formula modules.
 - `configs/` - system, user, device, and UI configuration files.
 - `ui/` - menu, dialog, form, and screen layout definitions.
+- `guiapi/` - text-mode GUI service numbers, events, widgets, and API bridge.
 - `docs/` - operating environment design notes.
+- `APPS.md` - application catalog.
+- `UI.md` - UI file map.
+- `FEATURES.md` - feature matrix.
+- `FUNCTIONS.md` - function and subfunction catalog.
+- `LOGIC.md` - logic and sublogic flow.
 
 ## Subkernel Modules
 

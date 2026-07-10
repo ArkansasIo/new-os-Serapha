@@ -1,0 +1,6 @@
+controller spreadsheet
+on N command new_sheet
+on E command edit_cell
+on F command formula
+on S command save_sheet
+on B goto main

@@ -1,0 +1,5 @@
+controller help
+on I command help_index
+on C command help_commands
+on A command help_api
+on B goto main

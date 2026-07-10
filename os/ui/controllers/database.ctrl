@@ -1,0 +1,6 @@
+controller database
+on T command list_tables
+on Q command query
+on I command import
+on E command export
+on B goto main

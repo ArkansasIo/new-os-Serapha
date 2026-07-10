@@ -1,0 +1,7 @@
+controller main
+on F goto files
+on D goto database
+on S goto spreadsheet
+on T goto settings
+on H goto help
+on Q command quit

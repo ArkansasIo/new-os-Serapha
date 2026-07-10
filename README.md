@@ -8,6 +8,9 @@ that can host a legally obtained CP/M image.
 
 ## Layout
 
+- `PROJECT.md` - repository-level index.
+- `BUILD.md` - build command reference.
+- `RUN.md` - run command reference.
 - `docs/` - hardware, memory map, and bring-up notes.
 - `asm/` - reusable 8080-compatible assembly includes, libraries, drivers, runtime, monitor, and programs.
 - `os/` - CPMX operating environment scaffold with subkernel, menus, API, database, spreadsheet, UI, and settings.
@@ -42,6 +45,17 @@ The default design is intentionally simple:
    ```
 
 5. Port `cpm/bios.asm` to your exact hardware I/O ports.
+6. Build a clean-room system image:
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-system-image.ps1
+   ```
+
+7. Build the project-owned binary package:
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-my-binaries.ps1
+   ```
 
 ## Host-Side Model
 

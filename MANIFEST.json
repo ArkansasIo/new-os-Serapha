@@ -1,0 +1,19 @@
+{
+  "name": "new-os-serapha",
+  "type": "clean-room-cpm-computer-and-os-scaffold",
+  "primary_languages": ["8080-assembly", "javascript", "powershell", "python", "csharp"],
+  "entry_points": {
+    "asm_build": "tools/build-asm.ps1",
+    "binary_package": "tools/build-my-binaries.ps1",
+    "system_image": "tools/build-system-image.ps1",
+    "ui_preview": "tools/build-ui-preview.ps1",
+    "com_runner": "tools/run-com.js"
+  },
+  "outputs": {
+    "firmware": "my-binaries/firmware/monitor.bin",
+    "bios": "my-binaries/cpm/bios.bin",
+    "programs": "my-binaries/programs",
+    "disk_image": "my-binaries/images/cpmx-system.dsk",
+    "ui_previews": "output/ui"
+  }
+}

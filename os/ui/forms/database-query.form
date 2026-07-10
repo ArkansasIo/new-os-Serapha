@@ -1,0 +1,5 @@
+form database_query
+field sql text 64
+field output char 12
+button Run
+button Cancel

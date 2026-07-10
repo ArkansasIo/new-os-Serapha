@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "channel": "local",
+  "include_binaries": true,
+  "include_output": false,
+  "include_vendor": false
+}

@@ -1,0 +1,5 @@
+screen help
+title Help
+menu Index Commands API Back
+text CPMX provides a text-mode GUI API for CP/M-class systems.
+status F Files  D Database  S Spreadsheet  T Settings  Q Quit
