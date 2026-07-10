@@ -1,0 +1,3 @@
+name=INVENTORY
+columns=SKU,NAME,QTY,PRICE
+row.1=0001,PART,0,0

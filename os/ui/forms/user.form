@@ -1,0 +1,5 @@
+form user
+field name char 16
+field home char 2
+field shell char 8
+field admin bool

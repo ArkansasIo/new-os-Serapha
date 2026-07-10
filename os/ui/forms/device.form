@@ -1,0 +1,5 @@
+form device
+field name char 8
+field type char 12
+field port char 8
+field enabled bool

@@ -1,0 +1,4 @@
+screen database
+title Database
+menu Tables Query Import Export
+grid tables name rows columns modified

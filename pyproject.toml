@@ -1,0 +1,16 @@
+[project]
+name = "cpm-computer"
+version = "0.1.0"
+description = "Structured CP/M computer hardware, firmware, and emulator starter project"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+cpm-computer = "cpm_computer.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

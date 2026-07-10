@@ -1,0 +1,5 @@
+dialog confirm
+title Confirm
+text Are you sure?
+button Yes
+button No

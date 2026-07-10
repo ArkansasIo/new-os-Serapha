@@ -1,0 +1,4 @@
+name=BUDGET
+columns=ITEM,PLANNED,ACTUAL,DIFF
+row.1=RENT,0,0,=B1-C1
+row.2=POWER,0,0,=B2-C2

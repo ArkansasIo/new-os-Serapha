@@ -1,0 +1,8 @@
+screen settings
+title Settings
+field console_speed integer
+field video_mode text
+field default_drive text
+field date_format text
+button Save
+button Cancel

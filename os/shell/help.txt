@@ -1,0 +1,11 @@
+CPMX HELP
+
+M - open menu
+V - show version
+Q - quit from menus
+
+Applications:
+FILEMAN  file manager
+DBTOOL   database tool
+SHEET    spreadsheet
+SETTINGS system settings

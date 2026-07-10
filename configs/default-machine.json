@@ -1,0 +1,29 @@
+{
+  "name": "cpm-64k",
+  "cpu": "zilog-z80",
+  "clock_hz": 4000000,
+  "memory": {
+    "ram_size": 65536,
+    "rom_base": 0,
+    "rom_size": 8192,
+    "rom_disable_port": 31
+  },
+  "serial": {
+    "data_port": 0,
+    "status_port": 1,
+    "rx_ready_mask": 1,
+    "tx_ready_mask": 2
+  },
+  "disk": {
+    "command_port": 16,
+    "track_port": 17,
+    "sector_port": 18,
+    "dma_low_port": 19,
+    "dma_high_port": 20,
+    "status_port": 21,
+    "tracks": 77,
+    "sectors_per_track": 26,
+    "sector_size": 128,
+    "reserved_tracks": 2
+  }
+}

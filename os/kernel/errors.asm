@@ -1,0 +1,24 @@
+; CPMX error codes and helpers.
+
+CPMX_OK                 EQU 00H
+CPMX_ERR_BAD_SERVICE    EQU 01H
+CPMX_ERR_NO_MEMORY      EQU 02H
+CPMX_ERR_NOT_FOUND      EQU 03H
+CPMX_ERR_IO             EQU 04H
+CPMX_ERR_BAD_RECORD     EQU 05H
+CPMX_ERR_READ_ONLY      EQU 06H
+
+CPMX_LAST_ERROR:        DB 00H
+
+CPMX_SET_ERROR:
+            STA CPMX_LAST_ERROR
+            RET
+
+CPMX_CLEAR_ERROR:
+            XRA A
+            STA CPMX_LAST_ERROR
+            RET
+
+CPMX_GET_ERROR:
+            LDA CPMX_LAST_ERROR
+            RET

@@ -1,0 +1,4 @@
+screen main
+title CPMX Main
+menu Files Database Spreadsheet Settings Help
+status Drive User Memory Clock

@@ -1,0 +1,6 @@
+dialog file_open
+title Open File
+field drive text
+field name text
+button Open
+button Cancel

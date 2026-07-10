@@ -1,0 +1,11 @@
+; Disk sector copy sketch for CP/M.
+
+            ORG 0100H
+
+COPY_START: LXI D,COPY_MSG
+            CALL BDOS_PRINT_STRING
+            JMP BDOS_EXIT_PROGRAM
+
+COPY_MSG:   DB 'DISKCOPY PLACEHOLDER - BIOS ROUTINES REQUIRED$'
+
+            END COPY_START

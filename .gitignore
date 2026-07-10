@@ -1,0 +1,11 @@
+build/
+*.com
+*.hex
+*.lst
+*.rel
+*.sym
+*.dsk
+*.bin
+*.obj
+*.prn
+*.map
